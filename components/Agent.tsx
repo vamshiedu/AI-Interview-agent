@@ -118,7 +118,7 @@ const Agent = ({
     setCallStatus(CallStatus.CONNECTING);
 
     if (type === "generate") {
-      await vapi.start(process.env.NEXT_PUBLIC_VAPI_WORKFLOW_ID!, {
+      await vapi.start("787ad377-a239-41c3-9404-58df574eb830", {
         variableValues: {
           username: userName,
           userid: userId,
